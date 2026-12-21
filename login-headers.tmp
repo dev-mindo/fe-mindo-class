@@ -1,0 +1,12 @@
+HTTP/1.1 200 OK
+Vary: RSC, Next-Router-State-Tree, Next-Router-Prefetch, Accept-Encoding
+x-nextjs-cache: HIT
+X-Powered-By: Next.js
+Cache-Control: s-maxage=31536000, stale-while-revalidate
+ETag: "99nnlxywfvfls"
+Content-Type: text/html; charset=utf-8
+Content-Length: 20254
+Date: Sat, 17 Oct 2026 08:19:33 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
